@@ -1,16 +1,5 @@
 # Baymax
- A voice and text AI assistant that helps you stay on top of job applications and assessments. Java 17, Spring Boot, MySQL.
-
-<img width="1920" height="1140" alt="screenshot" src="https://github.com/user-attachments/assets/fb218ccb-4afb-4dc2-b306-50d8c814f760" />
-
-## Features
-- Chat by typing or speaking
-- (what it does with applications)
-- (what it does with assessments)
-- Saves data in MySQL
-
-## Tech stack
-Java 17, Spring Boot, MySQL, OpenAI API, browser speech recognition
+Voice and text assistant for daily tasks, timed reminders and conversation. Java 17, Spring Boot, MySQL.
 
 ## Run
 Needs JDK 17+, Maven and a running MySQL 8 server. The `baymax` database and tables are created on first start.
@@ -23,6 +12,9 @@ Needs JDK 17+, Maven and a running MySQL 8 server. The `baymax` database and tab
 
 PowerShell: use `$env:NAME="value"` instead of `export`.
 Open http://localhost:8080.
+
+## Reminders
+Alerts appear while the page is open. Allow notifications when the browser asks.
 
 ## Voice
 Press the mic, speak, and Baymax sends what it heard. Use Chrome or Edge. The browser's speech

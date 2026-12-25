@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baymax</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<main>
+  <section class="chat">
+    <header>
+      <h1>Baymax</h1>
+      <label><input type="checkbox" id="speak" checked> Read replies aloud</label>
+    </header>
+    <div id="log" aria-live="polite"></div>
+    <p id="status" role="status"></p>
+    <form id="f">
+      <button type="button" id="mic" aria-label="Start voice input" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+      </button>
+      <input id="q" placeholder="Remind me to call home at 7 pm" aria-label="Message" autocomplete="off">
+      <button id="send">Send</button>
+    </form>
+  </section>
+  <aside>
+    <h2>Reminders</h2>
+    <ul id="list"></ul>
+  </aside>
+</main>
+<canvas id="wave" width="600" height="200" aria-hidden="true" hidden></canvas>
+<script src="wave.js"></script>
+<script src="app.js"></script>
+</html>
